@@ -1,0 +1,1 @@
+docker exec -it ubuntu2204docker-nav2 /bin/bash
