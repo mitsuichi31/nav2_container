@@ -9,5 +9,5 @@ docker run --rm -it --privileged \
         -v /home/$USER_NAME/docker:/$USER_NAME/docker \
         -e DISPLAY=$DISPLAY \
         --network host \
-        --name ubuntu2204docker-nav2 \
-        ubuntu2204docker:nav2
+        --name ubuntu2404docker-nav2 \
+        ubuntu2404docker:nav2
